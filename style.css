@@ -147,3 +147,17 @@ button.menu svg{margin:0}
 @media(min-width:901px) and (max-aspect-ratio:6/5){
  .hero:before{background:linear-gradient(90deg,#002580fa 0%,#002886c9 27%,#00257c77 47%,transparent 74%)}
 }
+.map{display:block;width:100%;aspect-ratio:16/10;margin-top:32px;border:1px solid #fff6;border-radius:16px;background:#ffffff14}
+footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px;align-items:start;padding:18px 0 34px;margin-bottom:26px;border-bottom:1px solid #ffffff26}
+footer h3{font:700 13px Inter,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px}
+footer p{color:#b9c8ec;margin-top:16px;max-width:30ch}footer .cols a:not(.logo){display:block;padding:4px 0;color:#d6e2ff}footer a:hover{color:var(--yellow)}
+.wafloat{display:none}
+@media(max-width:1050px){footer .cols{grid-template-columns:1fr 1fr}}
+@media(max-width:760px),(max-aspect-ratio:9/10){
+ .wafloat{display:grid;place-items:center;position:fixed;right:16px;bottom:16px;z-index:8;width:58px;height:58px;border-radius:50%;font-size:26px;color:#031d5d;background:var(--yellow);box-shadow:0 8px 26px #00173455}
+ footer{padding-bottom:96px}
+}
+@media(max-width:520px){footer .cols{grid-template-columns:1fr}}
+.pad p.lead{margin:-.2em 0 1em;max-width:75ch}.pad p.lead+.cards{margin-top:2.6em}.story ul{margin:0 0 6px}
+img[src*=workshop]{object-position:50% 70%}
+.contacts span{display:flex;align-items:center;gap:12px;font-weight:bold}footer .hourshead{margin-top:24px}footer p.hours{margin-top:0}
