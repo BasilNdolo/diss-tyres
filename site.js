@@ -1,6 +1,7 @@
 'use strict';
 const $ = selector => document.querySelector(selector);
 const all = selector => [...document.querySelectorAll(selector)];
+$('#year').textContent = new Date().getFullYear(); // ponytail: 2026 in the HTML is the no-JS fallback
 const menu = $('button.menu'), nav = $('#nav'), call = $('.call'), phones = $('#phones');
 function expand(which) {
   menu.setAttribute('aria-expanded', which === menu);
