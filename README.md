@@ -12,7 +12,7 @@ Open index.html in a modern browser to preview the site locally. Keep all seven 
 
 - The homepage is index.html. Each service has its own HTML page. Keep the card order in sync with the service dropdown. The JavaScript matches service links to dropdown positions.
 - site.js handles navigation, the film controls, selection of brands and services, and the WhatsApp draft. The site has no server-side enquiry database. Customers review their message in WhatsApp and send it themselves.
-- WhatsApp uses +254 724 762 522. The telephone links use this number and +254 722 885 197. Search all HTML files and site.js if changing numbers. Directions use a Google Maps text search for Diss Tyres, Kago Street and Sosiani Street, Eldoret. Replace with the confirmed Maps place link if available.
+- WhatsApp uses +254 722 885 197. The telephone links use this number and +254 724 762 522. Search all HTML files and site.js if changing numbers. Directions use a Google Maps text search for Diss Tyres, Kago Street and Sosiani Street, Eldoret. Replace with the confirmed Maps place link if available.
 - The 20-second silent film has desktop and smaller mobile encodes. With reduced motion or data saving enabled, the visitor can start the film manually. The service imagery, landscape and shop scenes are generated illustrations. They do not document the real premises or staff. No customer-supplied workshop photos are used.
 - The local Montserrat and Inter font subsets are accompanied by their licence files.
 

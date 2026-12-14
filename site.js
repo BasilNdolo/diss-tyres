@@ -75,6 +75,6 @@ if (film) {
     e.preventDefault();
     const values = [...new FormData(form)].filter(([,v])=>v.trim()).map(([k,v])=>k+' — '+v.trim());
     const message=['Hello Diss Tyres, please send me a quote.',...values].join('\n');
-    location.assign('https://wa.me/254724762522?text='+encodeURIComponent(message));
+    location.assign('https://wa.me/254722885197?text='+encodeURIComponent(message));
   };
 }
